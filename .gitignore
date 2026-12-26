@@ -1,0 +1,23 @@
+# Build outputs
+*.exe
+*.pdb
+*.ilk
+*.obj
+*.o
+*.out
+*.lib
+*.exp
+*.dll
+build/
+
+# Local VS Code state (shared configs in .vscode are kept)
+.vscode/*
+!.vscode/c_cpp_properties.json
+!.vscode/launch.json
+!.vscode/tasks.json
+.vs/
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
