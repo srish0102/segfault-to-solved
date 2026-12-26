@@ -1,14 +1,26 @@
-# Segfault to Solved
+<div align="center">
 
-My daily C++ journey, from language basics to data structures and algorithms (DSA) on LeetCode. Each file stands on its own and has its own `main()`.
+# 🎀 Segfault to Solved 🎀
 
-## Progress tracker
+**My daily C++ journey, from language basics to DSA on LeetCode** 🌸
 
-| C++ basics | LeetCode easy | LeetCode medium | LeetCode hard | LeetCode total |
+![C++20](https://img.shields.io/badge/C%2B%2B20-ffb6c1?style=for-the-badge&logo=cplusplus&logoColor=white)
+![LeetCode](https://img.shields.io/badge/LeetCode-f8a5c2?style=for-the-badge&logo=leetcode&logoColor=white)
+![Learning daily](https://img.shields.io/badge/learning-daily-d8b4e2?style=for-the-badge&labelColor=e6a4c4)
+
+₊˚⊹♡ *one bug at a time* ♡⊹˚₊
+
+</div>
+
+Each file stands on its own and has its own `main()`. DSA is short for data structures and algorithms.
+
+## 🌷 Progress tracker
+
+| 🩷 C++ basics | 🌱 LeetCode easy | 🌼 LeetCode medium | 🌹 LeetCode hard | 👑 LeetCode total |
 | :---: | :---: | :---: | :---: | :---: |
 | 5 | 1 | 0 | 0 | **1** |
 
-### Daily log
+### 📖 Daily log
 
 Newest first.
 
@@ -19,7 +31,7 @@ Newest first.
 | 2026-12-25 | Practised data types and `const` |
 | 2026-12-24 | Wrote my first program, Hello World |
 
-## C++ basics
+## 🧁 C++ basics
 
 | File | Topic |
 | --- | --- |
@@ -29,13 +41,13 @@ Newest first.
 | [array.cpp](array.cpp) | `std::array` and filling it with `std::iota` |
 | [scope.cpp](scope.cpp) | Block scope. **Does not compile on purpose**: it uses a variable outside its scope |
 
-## LeetCode
+## 💖 LeetCode
 
 | No. | Problem | Difficulty | Solution | Topic |
 | --- | --- | --- | --- | --- |
 | 1480 | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | Easy | [C++](leetcode_Q-1480_running-sum-of-1d-array.cpp) | Arrays, prefix sum |
 
-## Build and run
+## ✨ Build and run
 
 You need a compiler that supports C++20, such as Clang or GCC. Compile one file at a time:
 
@@ -46,10 +58,16 @@ clang++ -std=c++20 array.cpp -o array.exe
 
 With GCC, use `g++` in place of `clang++`.
 
-### VS Code
+### 🦋 VS Code
 
 Install the C/C++ extension, open a `.cpp` file and press `F5` to build and run it. The configs in `.vscode` are for Windows and point to the Clang that ships with Visual Studio Build Tools. If yours is installed elsewhere, change the compiler path in `tasks.json` and `c_cpp_properties.json`.
 
-## How I use AI
+## 🤍 How I use AI
 
 I write the `.cpp` files in this repo myself. Claude manages the GitHub side: the README, the tracker, commits and pushes. I also ask it to check my code and explain errors while I'm learning.
+
+<div align="center">
+
+🌸 *Thanks for stopping by!* 🌸
+
+</div>
