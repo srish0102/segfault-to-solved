@@ -9,6 +9,7 @@ Small programs I'm writing while learning C++. Each file stands on its own and h
 | [const.cpp](const.cpp) | Constants with `const` |
 | [array.cpp](array.cpp) | `std::array` and filling it with `std::iota` |
 | [scope.cpp](scope.cpp) | Block scope. **Does not compile on purpose**: it uses a variable outside its scope |
+| [leetcode_Q-1480_running-sum-of-1d-array.cpp](leetcode_Q-1480_running-sum-of-1d-array.cpp) | LeetCode 1480: running sum of a 1D array |
 
 ## Build and run
 
