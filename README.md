@@ -49,3 +49,7 @@ With GCC, use `g++` in place of `clang++`.
 ### VS Code
 
 Install the C/C++ extension, open a `.cpp` file and press `F5` to build and run it. The configs in `.vscode` are for Windows and point to the Clang that ships with Visual Studio Build Tools. If yours is installed elsewhere, change the compiler path in `tasks.json` and `c_cpp_properties.json`.
+
+## How I use AI
+
+I write the `.cpp` files in this repo myself. Claude manages the GitHub side: the README, the tracker, commits and pushes. I also ask it to check my code and explain errors while I'm learning.
