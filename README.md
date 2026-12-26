@@ -1,6 +1,8 @@
-# C++ Basics
+# C++ Basics and DSA
 
-Small programs I'm writing while learning C++. Each file stands on its own and has its own `main()`.
+My daily C++ practice: small programs for learning the language, and LeetCode solutions for data structures and algorithms (DSA). Each file stands on its own and has its own `main()`.
+
+## C++ basics
 
 | File | Topic |
 | --- | --- |
@@ -9,7 +11,12 @@ Small programs I'm writing while learning C++. Each file stands on its own and h
 | [const.cpp](const.cpp) | Constants with `const` |
 | [array.cpp](array.cpp) | `std::array` and filling it with `std::iota` |
 | [scope.cpp](scope.cpp) | Block scope. **Does not compile on purpose**: it uses a variable outside its scope |
-| [leetcode_Q-1480_running-sum-of-1d-array.cpp](leetcode_Q-1480_running-sum-of-1d-array.cpp) | LeetCode 1480: running sum of a 1D array |
+
+## LeetCode
+
+| No. | Problem | Solution | Topic |
+| --- | --- | --- | --- |
+| 1480 | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | [C++](leetcode_Q-1480_running-sum-of-1d-array.cpp) | Arrays, prefix sum |
 
 ## Build and run
 
