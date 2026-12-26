@@ -1,6 +1,23 @@
-# C++ Basics and DSA
+# Segfault to Solved
 
-My daily C++ practice: small programs for learning the language, and LeetCode solutions for data structures and algorithms (DSA). Each file stands on its own and has its own `main()`.
+My daily C++ journey, from language basics to data structures and algorithms (DSA) on LeetCode. Each file stands on its own and has its own `main()`.
+
+## Progress tracker
+
+| C++ basics | LeetCode easy | LeetCode medium | LeetCode hard | LeetCode total |
+| :---: | :---: | :---: | :---: | :---: |
+| 5 | 1 | 0 | 0 | **1** |
+
+### Daily log
+
+Newest first.
+
+| Date | What I did |
+| --- | --- |
+| 2026-12-27 | Solved LeetCode 1480, Running Sum of 1d Array |
+| 2026-12-26 | Practised `std::array` and scope |
+| 2026-12-25 | Practised data types and `const` |
+| 2026-12-24 | Wrote my first program, Hello World |
 
 ## C++ basics
 
@@ -14,9 +31,9 @@ My daily C++ practice: small programs for learning the language, and LeetCode so
 
 ## LeetCode
 
-| No. | Problem | Solution | Topic |
-| --- | --- | --- | --- |
-| 1480 | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | [C++](leetcode_Q-1480_running-sum-of-1d-array.cpp) | Arrays, prefix sum |
+| No. | Problem | Difficulty | Solution | Topic |
+| --- | --- | --- | --- | --- |
+| 1480 | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | Easy | [C++](leetcode_Q-1480_running-sum-of-1d-array.cpp) | Arrays, prefix sum |
 
 ## Build and run
 
