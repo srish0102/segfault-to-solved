@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/folder-girl.png" alt="Pink folder with an illustrated girl peeking out, with big eyes and rosy cheeks" width="220">
+
 # 🎀 Segfault to Solved 🎀
 
 **My daily C++ journey, from language basics to DSA on LeetCode** 🌸
