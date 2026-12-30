@@ -14,13 +14,13 @@
 
 </div>
 
-Each file stands on its own and has its own `main()`. DSA is short for data structures and algorithms.
+Each file stands on its own and has its own `main()`, unless its table entry says otherwise. DSA is short for data structures and algorithms.
 
 ## 🌷 Progress tracker
 
 | 🩷 C++ basics | 🌱 LeetCode easy | 🌼 LeetCode medium | 🌹 LeetCode hard | 👑 LeetCode total |
 | :---: | :---: | :---: | :---: | :---: |
-| 8 | 4 | 0 | 0 | **4** |
+| 8 | 5 | 0 | 0 | **5** |
 
 ### 📖 Daily log
 
@@ -28,7 +28,7 @@ Newest first.
 
 | Date | What I did |
 | --- | --- |
-| 2026-12-31 | Practised reading an array from input and finding its maximum and minimum |
+| 2026-12-31 | Solved LeetCode 2293, Min Max Game. Practised reading an array from input and finding its maximum and minimum |
 | 2026-12-30 | Practised traversing an array with a `for` loop |
 | 2026-12-29 | Worked through LeetCode 1672, Richest Customer Wealth |
 | 2026-12-28 | Solved LeetCode 1929, Concatenation of Array, and LeetCode 1, Two Sum |
@@ -58,6 +58,7 @@ Newest first.
 | 1480 | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | Easy | [C++](leetcode_Q-1480_running-sum-of-1d-array.cpp) | Arrays, prefix sum |
 | 1672 | [Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/) | Easy | [C++](leetcode_Q-1672_richest-customer-wealth.cpp) | 2D arrays, nested loops |
 | 1929 | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | Easy | [C++](leetcode_Q-1929_concatenation-of-array.cpp) | Arrays, vector insert |
+| 2293 | [Min Max Game](https://leetcode.com/problems/min-max-game/) | Easy | [C++](Leetcode_Q_2293-Min-Max-Game.cpp) | Arrays, simulation. LeetCode class only, so it has no `main()` |
 
 ## ✨ Build and run
 
