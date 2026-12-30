@@ -20,7 +20,7 @@ Each file stands on its own and has its own `main()`. DSA is short for data stru
 
 | 🩷 C++ basics | 🌱 LeetCode easy | 🌼 LeetCode medium | 🌹 LeetCode hard | 👑 LeetCode total |
 | :---: | :---: | :---: | :---: | :---: |
-| 5 | 4 | 0 | 0 | **4** |
+| 6 | 4 | 0 | 0 | **4** |
 
 ### 📖 Daily log
 
@@ -28,6 +28,7 @@ Newest first.
 
 | Date | What I did |
 | --- | --- |
+| 2026-12-30 | Practised traversing an array with a `for` loop |
 | 2026-12-29 | Worked through LeetCode 1672, Richest Customer Wealth |
 | 2026-12-28 | Solved LeetCode 1929, Concatenation of Array, and LeetCode 1, Two Sum |
 | 2026-12-27 | Solved LeetCode 1480, Running Sum of 1d Array |
@@ -43,6 +44,7 @@ Newest first.
 | [datatypes.cpp](datatypes.cpp) | Built-in data types and their sizes with `sizeof` |
 | [const.cpp](const.cpp) | Constants with `const` |
 | [array.cpp](array.cpp) | `std::array` and filling it with `std::iota` |
+| [array-traversing.cpp](array-traversing.cpp) | Going through a C-style array with a `for` loop |
 | [scope.cpp](scope.cpp) | Block scope. **Does not compile on purpose**: it uses a variable outside its scope |
 
 ## 💖 LeetCode
