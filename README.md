@@ -20,7 +20,7 @@ Each file stands on its own and has its own `main()`, unless its table entry say
 
 | 🩷 C++ basics | 🌱 LeetCode easy | 🌼 LeetCode medium | 🌹 LeetCode hard | 👑 LeetCode total |
 | :---: | :---: | :---: | :---: | :---: |
-| 8 | 5 | 0 | 0 | **5** |
+| 10 | 5 | 0 | 0 | **5** |
 
 ### 📖 Daily log
 
@@ -28,7 +28,7 @@ Newest first.
 
 | Date | What I did |
 | --- | --- |
-| 2026-12-31 | Solved LeetCode 2293, Min Max Game. Practised reading an array from input and finding its maximum and minimum |
+| 2026-12-31 | Solved LeetCode 2293, Min Max Game. Practised reading an array from input and finding its maximum and minimum, and swapping two numbers |
 | 2026-12-30 | Practised traversing an array with a `for` loop |
 | 2026-12-29 | Worked through LeetCode 1672, Richest Customer Wealth |
 | 2026-12-28 | Solved LeetCode 1929, Concatenation of Array, and LeetCode 1, Two Sum |
@@ -48,6 +48,8 @@ Newest first.
 | [array-traversing.cpp](array-traversing.cpp) | Going through a C-style array with a `for` loop |
 | [input-array.cpp](input-array.cpp) | Reading an array from user input with `std::cin` |
 | [maximum-and-minimum-array-element.cpp](maximum-and-minimum-array-element.cpp) | Finding the largest and smallest elements of an array |
+| [swap_using_temp.cpp](swap_using_temp.cpp) | Swapping two numbers with a temporary variable |
+| [number_swap_without_var.cpp](number_swap_without_var.cpp) | Swapping two numbers without a third variable |
 | [scope.cpp](scope.cpp) | Block scope. **Does not compile on purpose**: it uses a variable outside its scope |
 
 ## 💖 LeetCode
